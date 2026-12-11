@@ -1,4 +1,4 @@
-[![New Testament Reader](bible.png)](https://bible-new-testament.vercel.app/)
+[![New Testament Reader](bible.png)](https://bible-old-and-new-testament.vercel.app/)
 
 # New Testament Reader
 
