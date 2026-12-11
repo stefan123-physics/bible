@@ -1,6 +1,6 @@
-[![New Testament Reader](bible.png)](https://bible-old-and-new-testament.vercel.app/)
+[![Holy Bible Reader](bible.png)](https://bible-old-and-new-testament.vercel.app/)
 
-# New Testament Reader
+# Holy Bible Reader
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
@@ -8,13 +8,13 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-A beautiful, modern web application for reading the entire New Testament, built with Next.js, TypeScript, and Tailwind CSS.
+A beautiful, modern web application for reading the complete Old and New Testament, built with Next.js, TypeScript, and Tailwind CSS.
 
 🔗 **Live Demo**: [https://bible-old-and-new-testament.vercel.app/](https://bible-old-and-new-testament.vercel.app/) 
 
 ## Features
 
-- **Complete New Testament**: All 27 books with 260 chapters from the World English Bible
+- **Complete Bible**: All 66 books with 1,189 chapters of the Old and New Testament from the World English Bible
 - **Beautiful Design**: Beige linear gradients with elegant typography
 - **Responsive**: Works perfectly on mobile, tablet, and desktop
 - **Lucide Icons**: Modern, beautiful icons throughout the interface
@@ -61,6 +61,7 @@ bible-reader/
 │   ├── ChapterSelector.tsx       # Chapter selection interface
 │   └── BibleReader.tsx           # Reading interface with navigation
 ├── data/
+│   ├── old-testament-data.json   # Complete Old Testament data
 │   └── new-testament-data.json   # Complete New Testament data
 └── public/                       # Static files
 
