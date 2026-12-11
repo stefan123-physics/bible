@@ -72,12 +72,12 @@ export default function SiteFooter({
           <p className="font-sans text-sm text-beige-600 dark:text-brown-400">
             &copy; {year}{' '}
             <a
-              href="https://github.com/raimonvibe"
+              href="https://github.com/stefan123-physics"
               target="_blank"
               rel="noopener noreferrer"
               className="text-beige-800 dark:text-brown-200 hover:underline"
             >
-              raimonvibe
+              stefan123-physics
             </a>
             . MIT License.
           </p>
