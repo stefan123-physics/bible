@@ -5,60 +5,18 @@ interface SiteFooterProps {
 
 const SOCIAL_LINKS = [
   {
-    href: 'https://x.com/raimonvibe/',
+    href: 'https://x.com/stefan_physics',
     label: 'X',
     icon: 'fa-brands fa-x-twitter',
     className:
       'bg-beige-700 hover:bg-blue-500 dark:bg-slate-700 dark:hover:bg-blue-500',
   },
   {
-    href: 'https://www.youtube.com/channel/UCDGDNuYb2b2Ets9CYCNVbuA/videos/',
-    label: 'YouTube',
-    icon: 'fab fa-youtube',
-    className:
-      'bg-beige-700 hover:bg-red-500 dark:bg-red-900/80 dark:hover:bg-red-500',
-  },
-  {
-    href: 'https://www.tiktok.com/@raimonvibe/',
-    label: 'TikTok',
-    icon: 'fab fa-tiktok',
-    className:
-      'bg-beige-700 hover:bg-neutral-900 dark:bg-neutral-800 dark:hover:bg-neutral-500',
-  },
-  {
-    href: 'https://www.instagram.com/raimonvibe/',
-    label: 'Instagram',
-    icon: 'fab fa-instagram',
-    className:
-      'bg-beige-700 hover:bg-pink-500 dark:bg-pink-900/80 dark:hover:bg-pink-500',
-  },
-  {
-    href: 'https://medium.com/@raimonvibe/',
-    label: 'Medium',
-    icon: 'fab fa-medium',
-    className:
-      'bg-beige-700 hover:bg-green-600 dark:bg-green-900/80 dark:hover:bg-green-500',
-  },
-  {
-    href: 'https://github.com/raimonvibe/',
+    href: 'https://github.com/stefan123-physics',
     label: 'GitHub',
     icon: 'fab fa-github',
     className:
       'bg-beige-700 hover:bg-neutral-700 dark:bg-neutral-700 dark:hover:bg-neutral-400',
-  },
-  {
-    href: 'https://www.linkedin.com/in/raimonvibe/',
-    label: 'LinkedIn',
-    icon: 'fab fa-linkedin-in',
-    className:
-      'bg-beige-700 hover:bg-blue-600 dark:bg-blue-900/80 dark:hover:bg-blue-500',
-  },
-  {
-    href: 'https://www.facebook.com/profile.php?id=61563450007849',
-    label: 'Facebook',
-    icon: 'fab fa-facebook-f',
-    className:
-      'bg-beige-700 hover:bg-blue-700 dark:bg-blue-950/80 dark:hover:bg-blue-600',
   },
 ] as const
 
@@ -89,10 +47,10 @@ export default function SiteFooter({
 
           <div>
             <h2 className="font-display font-semibold text-lg text-beige-900 dark:text-brown-50 mb-4">
-              Connect with Raimon
+              Connect
             </h2>
 
-            <ul className="grid grid-cols-4 gap-3 list-none p-0 m-0">
+            <ul className="flex gap-3 list-none p-0 m-0">
               {SOCIAL_LINKS.map((link) => (
                 <li key={link.label}>
                   <a
